@@ -22,6 +22,8 @@ Using Drupal Console you can get a list of all the plugin types defined for a sp
 ### Based on annotations
 Almost (but not all) plugin types use annotated class discovery. In addition, annotations in Drupal are currently only used for the plugin system. As such, you can look at the list of annotation classes and get a pretty good idea of available plugin types.
 
+[List of annotation classes](https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation)
+
 There are a handful of plugin types that use YAML discovery. The best way I know of to discover which those are right now is to search for all usages of `\Drupal\Core\Plugin\Discovery\YamlDiscovery` in your code base. This should help you discover the plugin manager class, and thereby the plugin type.
 
 ### Look for plugin manager services
