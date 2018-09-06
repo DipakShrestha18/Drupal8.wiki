@@ -27,5 +27,5 @@ Almost (but not all) plugin types use annotated class discovery. In addition, an
 There are a handful of plugin types that use YAML discovery. The best way I know of to discover which those are right now is to search for all usages of `\Drupal\Core\Plugin\Discovery\YamlDiscovery` in your code base. This should help you discover the plugin manager class, and thereby the plugin type.
 
 ### Look for plugin manager services
-You can use the list of services here and search for any prefixed with plugin.manager.. This isn't foolproof because there is no requirement that a plugin manager is named with this prefix, but it is a best practice. That should point you to the plugin manager class, and thereby the plugin type.
+You can use the list of services [here](https://api.drupal.org/api/drupal/services) and search for any prefixed with plugin.manager.. This isn't foolproof because there is no requirement that a plugin manager is named with this prefix, but it is a best practice. That should point you to the plugin manager class, and thereby the plugin type.
 
